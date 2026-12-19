@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Fisum 🤍</title>
+
+    <meta name="description"
+        content="A little birthday surprise made especially for Fisum, from Eyosiyas.">
+
+    <meta name="theme-color" content="#fcfbfd">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- BACKGROUND DECORATION -->
+    <div class="background-hearts" id="backgroundHearts"
+        aria-hidden="true"></div>
+
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            for fisum <span>♡</span>
+        </a>
+
+        <a href="#letter" class="nav-link">
+            A little letter
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- ==============================
+             1. HERO SECTION
+        =============================== -->
+
+        <section class="hero" id="home">
+
+            <p class="small-heading">
+                A LITTLE GIFT FOR SOMEONE SPECIAL
+            </p>
+
+            <h1>
+                Happy Birthday,
+                <span>Fisum 🤍</span>
+            </h1>
+
+            <p class="hero-description">
+                I made a little something for you.
+                I hope it brings a smile to your face.
+            </p>
+
+            <button class="primary-button" id="startButton" type="button">
+                Open your surprise <span>♡</span>
+            </button>
+
+            <div class="hero-bottom">
+                made with love & care · from Eyosiyas
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             2. PHOTO GALLERY
+        =============================== -->
+
+        <section class="gallery-section" id="gallery">
+
+            <p class="small-heading">LITTLE MOMENTS</p>
+
+            <h2>
+                A little collection of <em>you.</em>
+            </h2>
+
+            <p class="section-description">
+                Five pictures, five little reminders of your beautiful presence.
+            </p>
+
+            <div class="photo-gallery">
+
+                <div class="photo-card photo-one">
+                    <img src="images/photo1.jpg"
+                        alt="Fisum - photo 1"
+                        loading="lazy">
+                </div>
+
+                <div class="photo-card photo-two">
+                    <img src="images/photo2.jpg"
+                        alt="Fisum - photo 2"
+                        loading="lazy">
+                </div>
+
+                <div class="photo-card photo-three">
+                    <img src="images/photo3.jpg"
+                        alt="Fisum - photo 3"
+                        loading="lazy">
+                </div>
+
+                <div class="photo-card photo-four">
+                    <img src="images/photo4.jpg"
+                        alt="Fisum - photo 4"
+                        loading="lazy">
+                </div>
+
+                <div class="photo-card photo-five">
+                    <img src="images/photo5.jpg"
+                        alt="Fisum - photo 5"
+                        loading="lazy">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             3. BIRTHDAY LETTER
+        =============================== -->
+
+        <section class="message-section" id="letter">
+
+            <div class="message-card">
+
+                <p class="small-heading">
+                    WORDS FROM EYOSIYAS
+                </p>
+
+                <h2>
+                    A little letter <em>for you.</em>
+                </h2>
+
+                <p class="message-intro">
+                    Dear Fisum,
+                </p>
+
+                <p class="message-text">
+
+                    Some people make ordinary moments feel a little
+                    more special, simply by being themselves.
+
+                    <br><br>
+
+                    Today is your day, and I hope you remember how
+                    much happiness you deserve. May your new year
+                    bring you beautiful memories, genuine smiles,
+                    new opportunities, and countless reasons to
+                    be proud of yourself.
+
+                    <br><br>
+
+                    Keep being your wonderful self.
+                    Never forget that you deserve good things.
+
+                </p>
+
+                <p class="message-signature">
+                    With warm wishes,
+                    <br>
+                    Eyosiyas 🤍
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             4. BIRTHDAY TREASURE HUNT
+        =============================== -->
+
+        <section class="game-section" id="game">
+
+            <div class="game-heading">
+
+                <span class="small-heading">
+                    A SPECIAL LITTLE ADVENTURE
+                </span>
+
+                <h2>
+                    Fisum's Birthday
+                    <em>Treasure Hunt</em>
+                </h2>
+
+                <p class="section-description">
+                    A few little surprises are waiting for you.
+                    Let's discover them together. 🤍
+                </p>
+
+            </div>
+
+
+            <!-- GAME PANEL -->
+
+            <div class="game-panel">
+
+                <!-- GAME HEADER -->
+
+                <div class="game-topline">
+
+                    <span id="gameStage">
+                        CHAPTER 01 · LITTLE TREASURES
+                    </span>
+
+                    <span class="game-chip" id="gameStatusChip">
+                        READY ♡
+                    </span>
+
+                </div>
+
+
+                <!-- PROGRESS -->
+
+                <div class="progress-track"
+                    role="progressbar"
+                    aria-label="Birthday game progress"
+                    aria-valuemin="0"
+                    aria-valuemax="6"
+                    aria-valuenow="0"
+                    id="progressTrack">
+
+                    <div class="progress-fill" id="progressBar"></div>
+
+                </div>
+
+
+                <!-- GAME STATISTICS -->
+
+                <div class="game-stats">
+
+                    <div class="game-stat">
+
+                        <span>YOUR MOVES</span>
+
+                        <strong id="moves">0</strong>
+
+                    </div>
+
+
+                    <div class="game-stat">
+
+                        <span>WISHES FOUND</span>
+
+                        <strong id="matches">0 / 6</strong>
+
+                    </div>
+
+
+                    <div class="game-stat">
+
+                        <span>HINTS USED</span>
+
+                        <strong id="hintsUsed">0</strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MEMORY BOARD
+                     JavaScript creates the 12 cards here.
+                -->
+
+                <div class="memory-board"
+                    id="memoryBoard"
+                    aria-label="Birthday matching game">
+
+                </div>
+
+
+                <!-- UNLOCKED WISH -->
+
+                <div class="wish-reveal" id="wishReveal"
+                    aria-live="polite">
+
+                    <span id="wishIcon">✧</span>
+
+                    <p id="wishText">
+                        Find your first matching pair to discover a little wish.
+                    </p>
+
+                </div>
+
+
+                <!-- GAME MESSAGE -->
+
+                <p class="game-message"
+                    id="gameMessage"
+                    aria-live="polite">
+
+                    Take your time, birthday girl.
+                    There's no rush. 🌷
+
+                </p>
+
+
+                <!-- GAME CONTROLS -->
+
+                <div class="game-controls">
+
+                    <button class="hint-button"
+                        id="hintButton"
+                        type="button">
+
+                        Need a little hint? ✨
+
+                    </button>
+
+
+                    <button class="restart-button"
+                        id="restartGame"
+                        type="button">
+
+                        Start again ↻
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- GAME COMPLETION -->
+
+            <div class="game-winning"
+                id="gameWinning"
+                aria-live="polite">
+
+                <span class="winning-decoration">
+                    ✧ ♡ ✧
+                </span>
+
+                <h3>
+                    You found every little treasure!
+                </h3>
+
+                <p>
+                    Six little wishes, six lovely discoveries.
+                    But wait... I saved one more thing for you.
+                </p>
+
+                <button class="primary-button"
+                    id="openGiftButton"
+                    type="button">
+
+                    Open your little gift 🎁
+
+                </button>
+
+            </div>
+
+
+            <!-- SECRET BIRTHDAY LETTER -->
+
+            <div class="gift-note"
+                id="giftNote"
+                aria-live="polite">
+
+                <div class="gift-icon">💌</div>
+
+                <span class="small-heading">
+                    A LITTLE MESSAGE FROM EYOSIYAS
+                </span>
+
+                <h3>Dear Fisum,</h3>
+
+                <p>
+
+                    I hope this little surprise made you smile.
+
+                    Today is a reminder that another beautiful
+                    chapter of your life is beginning.
+
+                    May this year bring you genuine happiness,
+                    wonderful memories, kind people, and opportunities
+                    that make you proud.
+
+                    Keep being yourself, keep dreaming, and never
+                    forget that you deserve beautiful things.
+
+                </p>
+
+                <div class="gift-signature">
+
+                    Happy Birthday, Fisum. 🤍
+
+                    <br><br>
+
+                    From Eyosiyas
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             5. FINAL INTERACTIVE SURPRISE
+        =============================== -->
+
+        <section class="surprise-section" id="surprise">
+
+            <p class="small-heading">
+                ONE MORE THING
+            </p>
+
+            <h2>
+                There's a little surprise <em>waiting.</em>
+            </h2>
+
+            <p class="section-description">
+                I saved one more thing just for you.
+            </p>
+
+            <button class="primary-button"
+                id="surpriseButton"
+                type="button">
+
+                Reveal surprise 🎁
+
+            </button>
+
+            <div class="surprise-message"
+                id="surpriseMessage">
+
+                <h3>
+                    You deserve all the happiness, Fisum! 🤍
+                </h3>
+
+                <p>
+                    May every chapter ahead be even more beautiful
+                    than the last.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             6. FOOTER
+        =============================== -->
+
+        <footer class="footer">
+
+            <div class="footer-heart">♡</div>
+
+            <h2>
+                Once again, happy birthday.
+            </h2>
+
+            <p>
+                Stay happy. Stay wonderful. Stay you.
+            </p>
+
+            <div class="footer-signature">
+                From Eyosiyas 🤍
+            </div>
+
+            <p class="footer-small">
+                Made especially for Fisum · 2026
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
